@@ -8,6 +8,9 @@ Welcome to the gaego_handson wiki!
 
 [Google Cloud SDK](https://cloud.google.com/sdk/), [App Engine Go SDK](https://cloud.google.com/appengine/downloads?hl=ja#Google_App_Engine_SDK_for_Go)をDownloadし、Pathを通す
 
+$GOPATHを設定する
+gae/goの場合GOPATHをアプリケーションとは別のディレクトリに設定してあげるのが良いです。
+
 goapp commandが使えるようになればOK
 
 ```
