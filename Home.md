@@ -15,6 +15,7 @@
 * [A Tour of Go](https://go-tour-jp.appspot.com/#1)
 * [Go言語の初心者が見ると幸せになれる場所](http://qiita.com/tenntenn/items/0e33a4959250d1a55045)
 * [GOPATH は適当に決めて問題ない](http://qiita.com/yuku_t/items/c7ab1b1519825cc2c06f)
+* [GAE/Go でのGOPATH設定](http://knightso.hateblo.jp/entry/2014/11/26/103637)
 * [GAE/Goのハマったところ( ・᷄ὢ・᷅ )](http://qiita.com/hogedigo/items/fae5b6fe7071becd4051)
 * [setup go-lang-idea-plugin for gae/go](http://qiita.com/sinmetal/items/0073a5cf9e613e05786f)
 * [goenvでgae/goと普通のgoの環境を切り替える](http://qiita.com/sinmetal/items/71cfba4ae27cc2366572)
