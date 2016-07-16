@@ -113,6 +113,7 @@ Part3では一覧を取得したが、Part4ではkeyを指定して1件取得す
 ### Part 5
 
 Part5 では指定したデータを更新するAPIを作成する。更新時はTransactionを使う。
+datastore.RunInTransactionは失敗した時に自動的に3回リトライするようになっているので、冪等性に気を付けること。
 
 * [handson/part5](https://github.com/sinmetal/gaego_handson/tree/handson/part5)を写経する。
 
