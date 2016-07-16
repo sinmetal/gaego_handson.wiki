@@ -136,3 +136,22 @@ Part6 では指定したデータを削除するAPIを作成する。
 [DHC](https://chrome.google.com/webstore/detail/dhc-resthttp-api-client/aejoelaoggembcahagimdiliamlcdmfm) などを利用して、http://localhost:8080/api/1/item?key={item key}に対してDelete Requestを送り、200が返ってくればOK
 
 * http://localhost:8000 からDatastore Viewerを利用して、指定したデータが削除されているかも確認してみよう。
+
+### Part 7
+
+Task QueueのPush Queueを使ってみよう。
+Push QueueはApp Engineが最初から持っているQueueの仕組み。
+ユーザの操作とは別のタイミングで非同期に処理を利用する時に、よく使う。
+今回のサンプルでは、新しくItemが登録された時に、なんらかの操作を行うことが想定されている。
+
+* [handson/part6](https://github.com/sinmetal/gaego_handson/tree/handson/part7)を写経する。
+
+* http://localhost:8080/api/1/item に対して以下のようなjsonをPOSTして、 `/queue/1/item` へのアクセスログが出力されれば成功
+
+```
+{
+    "title": "hoge"
+}
+```
+
+deployして試した場合は、 [App Engine Task Queue](https://console.cloud.google.com/appengine/taskqueues) を確認すると、実行中のTaskの数や直近1分間に処理したTaskの数を確認できます。
